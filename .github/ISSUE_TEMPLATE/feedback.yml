@@ -1,0 +1,58 @@
+name: TapTry feedback
+description: Feedback on a TapTry trial or step
+title: "[Feedback] "
+assignees:
+  - MrMxBlack
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying TapTry. This issue is public. Do not include private details, seed phrases, private keys, passwords, or contact details you do not want public.
+        Feedback is triaged in GitHub Issues. It is not sent automatically to the project team.
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: The TapTry project name or id.
+      placeholder: tapeforge
+    validations:
+      required: true
+  - type: input
+    id: trial
+    attributes:
+      label: Trial
+      description: The trial id, if TapTry filled it in.
+      placeholder: tapeforge-trial
+  - type: input
+    id: step
+    attributes:
+      label: Step
+      description: The step id, or trial-complete for the whole trial.
+      placeholder: truth
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: easy, difficult, not-working, useful, needs-improvement, or other.
+      placeholder: useful
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Comment
+      description: What happened, what was clear, and what should change?
+      placeholder: Tell us what you saw.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: English or Simplified Chinese.
+      placeholder: English
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Anything else that helps reproduce the issue. Public information only.

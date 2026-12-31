@@ -1,0 +1,80 @@
+name: Submit a project for a TapTry trial
+description: Propose a TapeOut ecosystem project for a guided TapTry trial
+title: "[Project submission] "
+assignees:
+  - MrMxBlack
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing a project. This issue is public. Do not include private contact details, seed phrases, private keys, passwords, or anything you do not want public.
+        A person reviews every submission before anything is published. Submitting does not publish a trial automatically.
+        Trial rules: public https links only, no wallet or signature required, simulated practice must be labelled SIMULATED, and anything that cannot be tested must be labelled UNAVAILABLE.
+  - type: input
+    id: project_name
+    attributes:
+      label: Project name
+      placeholder: Project name
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: One or two plain sentences. What does it do, and who is it for?
+      placeholder: A game whose rules are a circuit. New players catch bits and dodge glitches, free, no sign up.
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: general, deweb, game, devtool, finance, ai, infra, community, or other.
+      placeholder: deweb
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: Official application URL
+      description: Public https link only.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: demo_url
+    attributes:
+      label: Demo URL
+      description: Optional public https link.
+      placeholder: https://
+  - type: input
+    id: repository_url
+    attributes:
+      label: Repository URL
+      description: Optional public https link.
+      placeholder: https://
+  - type: input
+    id: network
+    attributes:
+      label: Supported network
+      placeholder: X Layer
+  - type: textarea
+    id: trial_instructions
+    attributes:
+      label: Trial instructions
+      description: Five short steps, one idea each. About three minutes, no wallet.
+      placeholder: "Step 1: ... Step 2: ... Step 3: ... Step 4: ... Step 5: open ... and look for ..."
+  - type: input
+    id: contact
+    attributes:
+      label: Contact or project team profile
+      description: Optional and public. Never a seed phrase or private key.
+      placeholder: https://
+  - type: input
+    id: demo_type
+    attributes:
+      label: Demo type
+      description: simulated, sandboxed-preview, live-external, or unavailable.
+      placeholder: simulated
+    validations:
+      required: true
