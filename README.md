@@ -96,3 +96,34 @@ so commit the built assets with source changes.
   a sandboxed preview where the trial says so.
 - Submitted project links are not fetched by TapTry.
 - Approving or discussing a submission does not publish a trial by itself.
+
+## Round 402 realistic bench theme
+
+PCB bench plates with copper traces and corner screws, amber
+keys, paper trial cards, compact offline tag, phone nav clears
+content. Built assets: assets/index-8xa1te5d.js,
+assets/index-p1fmfj2m.css, assets/favicon-3841zhqx.svg.
+Sixteen trials, eighty steps, English and Simplified Chinese.
+Feedback and submissions use the GitHub Issue Forms in
+.github/ISSUE_TEMPLATE. No owner watchlist, guide, diagnostics
+data or server code is included.
+
+## Round 404 structural bench recomposition
+
+Same recomposition as the Muse edition: bench console Home
+with next-trial ticket, Explore search toolbar and selector
+rail, Detail ticket with step preview, two-column Workspace
+with folded analytics, Results certificate, Journey logbook
+with compact ledger lines, Submit readiness readout, locked
+Studio plate pointing at GitHub Issues. Sixteen trials,
+eighty steps, English and Simplified Chinese, honesty
+stamps. Feedback and submissions still use the GitHub Issue
+Forms; no owner watchlist, guide, diagnostics data or server
+code is included. Package: 51 files. Built assets:
+assets/index-4k1y0r03.js (1,171,179 bytes),
+assets/index-c85mejat.css (541,108 bytes),
+assets/favicon-3841zhqx.svg (458 bytes), index.html
+(1,707 bytes). Removed since round 403:
+assets/index-mms5qttt.js and assets/index-hpkzcq8p.css.
+Local serve check: index, JS and CSS all 200. Live upload
+of this round NOT VERIFIED in the build session.
